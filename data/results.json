@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:59:55.576Z",
+  "updatedAt": "2026-12-12T11:30:24.408Z",
   "draws": [
     {
       "date": "2020-01-03",
@@ -12161,6 +12161,22 @@
       "prizes": {
         "Manolax": 3.92
       },
+      "source": "euromillones.com.es"
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        22,
+        25,
+        32,
+        37,
+        39
+      ],
+      "stars": [
+        3,
+        4
+      ],
+      "prizes": {},
       "source": "euromillones.com.es"
     }
   ]
