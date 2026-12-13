@@ -4,7 +4,7 @@ const players=[
   {name:'Piti',numbers:[3,17,23,35,49],stars:[5,8],avatar:'assets/avatars/piti.png',paid:true},
   {name:'Grego',numbers:[9,23,25,30,31],stars:[3,7],avatar:'assets/avatars/grego.png',paid:true},
   {name:'Rosky',numbers:[9,17,22,28,49],stars:[1,3],avatar:'assets/avatars/rosky.png',paid:true},
-  {name:'Irish',numbers:[6,7,18,22,50],stars:[7,12],avatar:'assets/avatars/irish.png'}
+  {name:'Irish',numbers:[6,7,18,22,50],stars:[7,12],avatar:'assets/avatars/irish.png',paid:true}
 ];
 const officialResults=`2025-12-05|9,15,25,34,46|8,12
 2025-12-09|2,8,13,29,49|2,11
@@ -83,7 +83,7 @@ let draws=[...officialDraws,...savedDraws.filter(saved=>!officialDraws.some(offi
 // Saldo conciliado de la Lotobolsa tras las apuestas ya realizadas.
 const accountStartDate='2026-08-19';
 const accountStartBalance=208.48;
-const accountTopUps=[{date:'2026-09-29',amount:260}];
+const accountTopUps=[{date:'2026-09-29',amount:260},{date:'2026-12-13',amount:260}];
 const accountSettledWeeklyCosts=0;
 const drawFromRemote=item=>({date:item.date,numbers:item.numbers.map(Number),stars:item.stars.map(Number),revenue:0,prizes:item.prizes||{},matches:getMatches(item.numbers.map(Number),item.stars.map(Number)),official:true,source:item.source||'Actualización automática'});
 async function loadLatestResults(){try{const response=await fetch('./data/results.json',{cache:'no-store'});if(!response.ok)return;const data=await response.json();if(!Array.isArray(data.draws))return;const remoteDraws=data.draws.map(drawFromRemote);const combined=new Map([...savedDraws,...officialDraws,...remoteDraws].map(draw=>[draw.date,draw]));draws=[...combined.values()];render();checkPrizeNotification();checkLowBalanceNotification()}catch{}}
