@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:30:24.408Z",
+  "updatedAt": "2026-12-16T09:38:13.738Z",
   "draws": [
     {
       "date": "2020-01-03",
@@ -12175,6 +12175,22 @@
       "stars": [
         3,
         4
+      ],
+      "prizes": {},
+      "source": "euromillones.com.es"
+    },
+    {
+      "date": "2026-12-15",
+      "numbers": [
+        11,
+        19,
+        25,
+        43,
+        50
+      ],
+      "stars": [
+        2,
+        6
       ],
       "prizes": {},
       "source": "euromillones.com.es"
