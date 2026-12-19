@@ -9,7 +9,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="apple-touch-icon" href="icons/torrijas-icon.svg" />
-  <link rel="stylesheet" href="styles.css?v=20261003-1" />
+  <link rel="stylesheet" href="styles.css?v=20261213-1" />
   <link rel="stylesheet" href="ranking.css?v=20261003-1" />
   </head>
   <body>
@@ -34,12 +34,12 @@
           <div id="playersGrid" class="players-grid"></div>
         </section>
         <section class="panel year-panel">
-          <div><p class="eyebrow">TEMPORADA ACTIVA</p><h2>Consultar por temporada</h2><p>La fecha de vuestra fiesta inicia la temporada del año siguiente e incluye todos los sorteos desde ese día.</p></div>
+          <div><p class="eyebrow">TEMPORADA ACTIVA</p><h2>Consultar por temporada</h2><p>La fiesta del 31 de diciembre deja la temporada actual completa; la siguiente comienza el 1 de enero.</p></div>
           <div id="yearTabs" class="year-tabs" aria-label="Años de Euromillones"></div>
         </section>
         <section class="panel"><div class="panel-title"><div><p class="eyebrow">POR AÑO</p><h2>Premios acumulados</h2></div></div><div id="yearlyChart" class="yearly-chart"></div></section>
         <section class="panel season-panel">
-          <div><p class="eyebrow">TEMPORADA DE LOS TORRIJAS</p><h2>Inicio de cálculo</h2><p>Usa la fecha de vuestra fiesta anual. Solo se contabilizarán los sorteos celebrados desde ese día.</p></div>
+          <div><p class="eyebrow">TEMPORADA DE LOS TORRIJAS</p><h2>Inicio de cálculo</h2><p>Indica la fecha de la fiesta anual. La nueva temporada se aplicará automáticamente al día siguiente.</p></div>
           <div class="season-control"><label for="seasonStart">Fecha de la fiesta<input id="seasonStart" type="date" /></label><button id="saveSeason" class="button primary">Aplicar fecha</button></div>
         </section>
       </section>
@@ -54,7 +54,7 @@
       </section>
 
       <section id="historial" class="view">
-        <section class="panel"><div class="panel-title"><div><p class="eyebrow">SORTEOS OFICIALES</p><h2>Historial</h2></div><span class="pill">Actualización diaria</span></div><div id="historyList" class="history-list"></div></section>
+        <section class="panel"><div class="panel-title"><div><p class="eyebrow">SORTEOS OFICIALES</p><h2>Historial</h2></div><div class="history-actions"><button id="refreshResults" class="button secondary" type="button">Comprobar actualizaciones</button><span id="refreshStatus" class="refresh-status" aria-live="polite"></span></div></div><div id="historyList" class="history-list"></div></section>
       </section>
 
       <section id="global" class="view">
@@ -71,6 +71,6 @@
       </section>
     </main>
     <template id="emptyState"><div class="empty"><strong>Aún no hay resultados disponibles.</strong><span>La aplicación los incorporará desde la fuente oficial de SELAE.</span></div></template>
-  <script src="app.js?v=20261003-1"></script>
+  <script src="app.js?v=20261213-1"></script>
   </body>
 </html>
